@@ -1,0 +1,38 @@
+<h1>Dashboard</h1>
+
+<div class="container">
+  <div class="row text-center">
+    <div class="col-md-6 mb-3">
+      <div class="card shadow-sm border-primary">
+        <div class="card-body">
+          <h5 class="card-title"><u>Total Expenses</u></h5>
+          <h2 class="text-primary">${{totalExpense()}}</h2>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6 mb-3">
+      <div class="card shadow-sm border-success">
+        <div class="card-body">
+          <h5 class="card-title"><u>Number of Expenses</u></h5>
+          <h2 class="text-success">{{numberOfExpenses()}}</h2>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6 mb-3">
+      <div class="card shadow-sm border-warning">
+        <div class="card-body">
+          <h5 class="card-title"><u>Average Expense per Transaction</u></h5>
+          <h2 class="text-warning">${{averageExpense()}}</h2>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6 mb-3">
+      <div class="card shadow-sm border-danger">
+        <div class="card-body">
+          <h5 class="card-title"><u>Highest Expense</u></h5>
+          <h2 class="text-danger">${{highestExpense()}}</h2>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

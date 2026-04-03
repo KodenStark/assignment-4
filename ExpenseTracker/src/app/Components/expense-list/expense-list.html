@@ -1,0 +1,12 @@
+<div class="container">
+    <h3>Expense List</h3>
+
+    @for (item of expenses(); track item.id) {
+        <app-expense-item [expense]="item" />
+    }
+    @empty {
+        <div class="container">
+            <div class="alert alert-dark text-center">No expenses found. Add a new expense to get started!</div>
+        </div>
+    }
+</div>

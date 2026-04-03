@@ -1,0 +1,35 @@
+<div class="container">
+  <div class="row justify-content-center">
+    <div class="card mt-4 w-50">
+      <div class="card shadow-sm">
+        <div class="card-body">
+          <h4 class="text-center"><u>Add Expense</u></h4>
+          <form (ngSubmit)="addNewExpense()">
+            <div>
+              <label class="form-label">Expense Title</label>
+              <input  type="text" class="form-control" [(ngModel)]="title" name="title" placeholder="Enter expense title" />
+            </div>
+            <br />
+            <div>
+              <label class="form-label">Amount($)</label>
+              <input type="number" class="form-control" [(ngModel)]="amount" name="amount" placeholder="0.00" />
+            </div>
+            <br />
+            <div>
+              <label class="form-label">Category</label>
+              <select class="form-select" [(ngModel)]="category" name="category">
+                @for (cat of expenseService.categories(); track cat){
+                  <option [value]="cat">{{cat}}</option>
+                }
+              </select>
+            </div>
+            <br />
+            <div class="d-grid">
+              <button type="submit" class="btn btn-primary">Add Expense</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

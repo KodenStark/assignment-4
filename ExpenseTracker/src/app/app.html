@@ -1,1 +1,18 @@
-<button class="btn btn-primary">Hi</button>
+<nav class="navbar bg-dark" data-bs-theme="dark">
+  <div class="container-fluid">
+    <span class="navbar-brand mb-0 h1">Expense Tracker</span>
+    <ul class="nav justify-content-end">
+        <li class="nav-item">
+            <button class="btn btn-primary" routerLink="">Dashboard</button>
+        </li>
+        <li class="nav-item">
+            <button class="btn btn-primary" routerLink="add">Add Expense</button>
+        </li>
+        <li class="nav-item">
+            <button class="btn btn-primary" routerLink="expenses">View Expenses</button>
+        </li>
+    </ul>
+  </div>
+</nav>
+
+<router-outlet />
