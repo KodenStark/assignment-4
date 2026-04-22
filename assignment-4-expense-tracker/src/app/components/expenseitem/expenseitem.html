@@ -1,0 +1,20 @@
+<div class="list-group-item d-flex justify-content-between align-items-center p-3 shadow-sm mb-2 border-start border-4"
+     [class.border-danger]="expense.amount > 500"
+     [class.border-primary]="expense.amount <= 500">
+  
+  <div class="ms-2 me-auto">
+    <div class="fw-bold">{{ expense.title }}</div>
+    <span class="badge rounded-pill bg-secondary">{{ expense.category }}</span>
+  </div>
+
+  <div class="text-end me-4">
+    <span class="fs-5 fw-bold" 
+          [ngStyle]="{'color': expense.amount > 500 ? 'red' : 'black'}">
+      {{ expense.amount | currency }}
+    </span>
+  </div>
+
+  <button class="btn btn-outline-danger btn-sm" (click)="onDelete()">
+    <i class="bi bi-trash"></i> Delete
+  </button>
+</div>
